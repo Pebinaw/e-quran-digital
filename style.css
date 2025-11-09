@@ -1,0 +1,212 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom right, #e8f8f1, #ffffff);
+    color: #333;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(90deg, #1a7f5a, #2eb872);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.container {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.2rem;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    background: #fff;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-title {
+    color: #1a7f5a;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.card-text {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+footer {
+    margin-top: 2rem;
+    background: #1a7f5a;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+/*tombol baca */
+.btn-baca {
+    background: #2e6b3e;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.btn-baca:hover {
+    background: #0d4f1e;
+    transform: scale(1.03);
+}
+
+.btn-baca.active {
+    background: #2e6b3e;
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(76, 175, 80, 0.7);
+}
+
+/* tampilan */
+#halaman-surat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* header halaman surat */
+.surat-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    background: #ffffffcc;
+    width: 100%;
+    padding: 10px 0;
+    backdrop-filter: blur(5px);
+    border-bottom: 1px solid #dcdcdc;
+    z-index: 10;
+}
+
+.surat-header h2 {
+    margin: 20px;
+    text-align: center;
+    font-size: 1.5rem;
+    color: #1a7f5a;
+}
+
+.top-bar {
+  position: fixed;
+  top: 50px;
+  left: 0;
+  right: 0;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  z-index: 999;
+}
+
+.btn-baca-tafsir {
+    background-color: #198754;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s ease;
+}
+
+.btn-baca-tafsir {
+    background: #198754;
+}
+
+.btn-baca-tafsir:hover {
+    background-color: #245932;
+}
+
+.btn-kembali, .btn-tafsir {
+  background-color: #198754;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.btn-kembali:hover, .btn-tafsir:hover {
+  background-color: #245932;
+}
+.btn-kembali:active, .btn-tafsir:active {
+  transform: scale(0.97);
+}
+
+#judul-surat {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+    font-size: 18px;
+    color: #198754;
+    font-weight: 600;
+}
+
+/* tombol kembali */
+.btn-kembali {
+    background-color: #198754;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s ease;
+}
+
+.btn-kembali:hover {
+    background-color: #245932;
+}
+
+/* judul surat di tengah */
+#judul-surat {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+    font-size: 18px;
+    color: #198754;
+    font-weight: 600;
+}
+
+/* isi surat */
+.container-surat {
+    padding: 20px;
+    max-width: 700px;
+    margin-top: 70px;
+}

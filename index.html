@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-Quran Digital</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"></script>
+
+
+</head>
+
+<body>
+  <header>e-Qur'an Digital</header>
+  <div class="container" id="daftar-surat"></div>
+
+  <!-- Halaman Surat (sebagai halaman baru) -->
+  <div id="halaman-surat" style="display:none;">
+    <div class="surat-header">
+      <button class="btn-kembali" onclick="window.location.href='index.html'">Kembali</button>
+      <h2 id="nama-surat"></h2>
+    </div>
+    <div id="isi-surat"></div>
+  </div>
+
+
+  <footer>© 2025 e-Qur'an | febiquran</footer>
+  <script src="script.js"></script>
+
+</body>
+
+
+</html>
